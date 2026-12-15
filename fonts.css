@@ -1,0 +1,48 @@
+@font-face {
+    font-family: "YekanBakh";
+    src: url("./fonts/YekanBakh/YekanBakh-Bold.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 700;
+}
+@font-face {
+    font-family: "YekanBakh";
+    src: url("./fonts/YekanBakh/YekanBakh-Regular.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 400;
+}
+@font-face {
+    font-family: "YekanBakh";
+    src: url("./fonts/YekanBakh/YekanBakh-Light.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 300;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("./fonts/Vazirmatn/Vazirmatn-Bold.woff2");
+    font-style: normal;
+    font-weight: 700;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("./fonts/Vazirmatn/Vazirmatn-SemiBold.woff2");
+    font-style: normal;
+    font-weight: 600;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("./fonts/Vazirmatn/Vazirmatn-Medium.woff2");
+    font-style: normal;
+    font-weight: 500;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("./fonts/Vazirmatn/Vazirmatn-Regular.woff2");
+    font-style: normal;
+    font-weight: 400;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("./fonts/Vazirmatn/Vazirmatn-Light.woff2");
+    font-style: normal;
+    font-weight: 300;
+}

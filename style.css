@@ -4,4 +4,81 @@
 }
 body{
     box-sizing: border-box;
+    font-family: "YekanBakh";
+}
+:root{
+    --primary-color:#8A6EF8;
+    --text-color:#282828;
+}
+.landing{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 134px 126px 0 120px;
+}
+.landing__title{
+    font-weight: bold;
+    color: var(--primary-color);
+    font-size: 48px;
+}
+.landing__description{
+    font-weight: 400;
+    color: var(--text-color);
+    font-size: 28px;
+     margin-top: 19px;
+    margin-right: 9px;
+}
+.landing__button{
+    background-color: var(--primary-color);
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 20px;
+    height: 56px;
+    width: 257px;
+    padding: 8px 53px;
+    border: none;
+    margin-top: 39px;
+}
+.landing__image img{
+    width: 477px;
+    height: 477px;
+}
+@media (max-width:767px) {
+    .landing{
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        padding: 126px 37px 0 37px;
+    }
+    .landing__details{
+        display: contents;
+    }
+    .landing__title{
+        font-size: 28px;
+        text-align: center;
+        order: 1;
+}
+    .landing__description{
+        font-size: 15px;
+        margin-top: 8px;
+        order: 2;
+}
+    .landing__image{
+        order: 3;
+}
+    .landing__image img{
+        width: 262px;
+        height: 262px;
+}
+    .landing__button{
+        font-size: 16px;
+        height: 42px;
+        width: 204px;
+        padding:8.5px 35px;
+        text-align: center;
+        order: 4;
+}
+
 }

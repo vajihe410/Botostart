@@ -1,3 +1,7 @@
+:root{
+    --primary-color:#8A6EF8;
+    --text-color:#282828;
+}
 *{
     margin: 0;
     padding: 0;
@@ -5,16 +9,14 @@
 body{
     box-sizing: border-box;
     font-family: "YekanBakh";
-}
-:root{
-    --primary-color:#8A6EF8;
-    --text-color:#282828;
+    color: var(--text-color);
+    padding: 0 110px;
 }
 .landing{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 134px 126px 0 120px;
+    padding-top: 134px;
 }
 .landing__title{
     font-weight: bold;
@@ -23,7 +25,6 @@ body{
 }
 .landing__description{
     font-weight: 400;
-    color: var(--text-color);
     font-size: 28px;
      margin-top: 19px;
     margin-right: 9px;
@@ -40,10 +41,107 @@ body{
     padding: 8px 53px;
     border: none;
     margin-top: 39px;
+    transition: all 0.2s ease-in;
 }
 .landing__image img{
     width: 477px;
     height: 477px;
+}
+.benefits{
+    display: flex;
+    margin-top: 154px;
+}
+.benefits__details{
+  width: 75%;
+}
+.benefits__list{
+    border: 1px dashed #6308FD33;
+    padding: 12px 20px;
+    border-radius: 21px;
+    position: sticky;
+}
+.benefits__list ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+}
+.benefits__list a{
+    text-decoration: none;
+    font-family: "Vazirmatn";
+    font-size: 22px; 
+    font-weight: 400;
+    color: var(--text-color);
+    transition: all 0.1s ease-in;
+}
+.benefits__list a:hover{
+    color: var(--primary-color);
+}
+.benefits__list a:checked{
+    color: var(--primary-color);
+    border-bottom: 1px solid #6308FD33;
+}
+.benefits__title{
+    margin: 42px 12px 12px;
+    font-size: 28px;
+    font-weight: bold;
+}
+.benefits__description{
+    font-family: "Vazirmatn";
+    font-size: 20px;
+    font-weight: 400;
+    text-align: justify;
+    margin-right: 12px;
+}
+.signin-card{
+    box-shadow: 0px 0px 4px 0px #6308FD1A, 0px 0px 53px 37px #E6DDEC40;
+    width: 353px;
+    height: calc(274px - 40px);
+    border-radius: 20px;
+    background-color: #fff;
+    padding: 20px;
+    position: sticky;
+    margin-right: 30px;
+}
+.signin-card__title{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.signin-card__realcost{
+    display: flex;
+    justify-content: space-between;
+    color: #00000099;
+    font-weight: 400;
+    font-size: 18px;
+}
+.signin-card__realcost p:last-child{
+    text-decoration: line-through;
+}
+.signin-card__cost{
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    font-size: 18px;
+     margin: 27px 0;
+}
+.signin-card__cost p:last-child{
+    color: var(--primary-color);
+}
+.signin-card__button{
+    background-color: var(--primary-color);
+    color: #fff;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    height: 44px;
+    width: 100%;
+    transition: all 0.1s ease-in;
+}
+.signin-card__button:hover,.landing__button:hover{
+    opacity: 80%;
 }
 @media (max-width:767px) {
     .landing{
@@ -59,19 +157,19 @@ body{
         font-size: 28px;
         text-align: center;
         order: 1;
-}
+    }
     .landing__description{
         font-size: 15px;
         margin-top: 8px;
         order: 2;
-}
+    }
     .landing__image{
         order: 3;
-}
+    }
     .landing__image img{
         width: 262px;
         height: 262px;
-}
+    }
     .landing__button{
         font-size: 16px;
         height: 42px;
@@ -79,6 +177,12 @@ body{
         padding:8.5px 35px;
         text-align: center;
         order: 4;
-}
+    }
+    .benefits__list a{
+        font-size: 16px; 
+    }
+    .benefits__description{
+        font-size: 15px;
+    }
 
 }

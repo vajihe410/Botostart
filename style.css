@@ -174,7 +174,69 @@ body{
     font-weight: 400;
     text-align: justify;
 }
+.syllabus{
+    background-color: var(--primary-color);
+    margin-top: 83px;
+    border-radius: 25px;
+    padding: 33px 50px;
+}
+.syllabus__title{
+    display: flex;
+    align-items: center;
+}
+.syllabus__title h2{
+    font-family: "Vazirman";
+    font-weight: 600;
+    font-size: 28px;
+    color: #fff;
+    margin-right: 13.8px;
+}
+.accordions{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 27px;
+}
+.accordion__item{
+    background-color: #fff;
+    border-radius: 25px;
+    padding: 16px 20px;
+}
+.accordion__header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.accordion__header p{
+    font-family: "Vazirman";
+    font-weight: 600;
+    font-size: 22px;
+}
+.accordion__list{
+    font-family: "Vazirman";
+    font-weight: 500;
+    font-size: 16px;
+    margin:20px 24px 16px;
+}
+.accordion__list li{
+   padding: 6px 0;
+}
+.arrow-up{
+    display: none;
+}
+.accordion__item[open] .arrow-down{
+    display: none;
+}
+.accordion__item[open] .accordion__header p{
+    color: var(--primary-color);
+}
+.accordion__item[open] .arrow-up{
+    display: block;
+}
 @media (max-width:767px) {
+    body{
+           padding: 0 29px;
+    }
     .landing{
         flex-direction: column;
         justify-content: space-between;
@@ -230,5 +292,39 @@ body{
         font-size: 10px;
 
     }
+    .syllabus{
+        padding: 20px 21px;
+    }
+
+    .syllabus__title h2{
+        font-size: 24px;
+        color: #fff;
+        margin-right: 6px;
+    }
+    .accordions{
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        margin-top: 21px;
+    }
+    .accordion__item{
+        padding: 16px 17px;
+    }
+
+    .accordion__header p{
+        font-size: 18px;
+    }
+    .accordion__list{
+        font-size: 14px;
+        margin:20px 14px 16px;
+    }
+    .accordion__list li{
+    padding: 6px 0;
+    }
+    .arrow-up, .arrow-down{
+        width: 16px;
+        height: 16px;
+    }
+
 
 }

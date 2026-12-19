@@ -143,6 +143,37 @@ body{
 .signin-card__button:hover,.landing__button:hover{
     opacity: 80%;
 }
+.feature__title{
+    margin: 84px auto 44px auto;
+    text-align: center;
+    font-weight: bold;
+    font-size: 28px;
+}
+.feature__title span{
+    color: var(--primary-color);
+}
+.cards{
+    display: grid;
+    grid-template-columns:repeat(4,1fr) ;
+    gap: 20px 17px;
+
+}
+.card{
+    box-shadow: 0px 0px 22px 10px #E4A4FF29, 0px 4px 4px 0px #00000040;
+    border-radius: 16px;
+    padding: 12px;
+    
+}
+.cards__title{
+    font-size: 14px;
+    font-weight: bold;
+    margin: 25px 0 14px;
+}
+.card__description{
+    font-size: 13px;
+    font-weight: 400;
+    text-align: justify;
+}
 @media (max-width:767px) {
     .landing{
         flex-direction: column;
@@ -183,6 +214,21 @@ body{
     }
     .benefits__description{
         font-size: 15px;
+    }
+    .feature__title{
+        margin: 68px auto 24px auto;
+        font-size: 20px;
+    }
+    .cards{
+        grid-template-columns:repeat(2,1fr) ;
+        gap: 12px;
+    }
+    .cards__title{
+        font-size: 13px;
+    }
+    .card__description{
+        font-size: 10px;
+
     }
 
 }

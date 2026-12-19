@@ -16,7 +16,7 @@ body{
     justify-content: space-between;
     align-items: center;
     padding-top: 134px;
-     padding: 0 110px;
+    padding: 134px 110px 154px;
 }
 .landing__title{
     font-weight: bold;
@@ -49,7 +49,6 @@ body{
 }
 .benefits{
     display: flex;
-    margin-top: 154px;
      padding: 0 110px;
 }
 .benefits__details{
@@ -244,6 +243,63 @@ body{
 .accordion__item[open] .arrow-up{
     display: block;
 }
+.teacher{
+    margin: 83px 107px;
+    width: 60%;
+}
+.teacher h2{
+    margin-bottom: 40px;
+    font-size: 28px;
+    font-weight: bold;
+}
+.teacher__info{
+    display: flex;
+    column-gap: 32px;
+}
+.teacher-images{
+    position: relative;
+}
+.teacher__image{
+    width: 256px;
+    height: 375px;
+    border-radius: 14px;
+    z-index: 10;
+}
+#arrow{
+    position: absolute;
+    z-index: -1;
+     top: -44px;
+    right: -77px;
+}
+
+#first-dot{
+    position: absolute;
+    z-index: -1;
+     bottom: -30px;
+    right: -40px;
+}
+#second-dot{
+    position: absolute;
+    z-index: -2;
+     bottom: 82px;
+    right: 218px;
+}
+
+.teacher__name{
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.teacher__description{
+    font-size: 16px;
+    font-weight: 600;
+    text-align: justify;
+}
+.teacher__career{
+    font-size: 20px;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
 .faq{
     margin: 96px auto 74px;
     position: relative;
@@ -396,10 +452,10 @@ body{
     }
     .faq{
         margin: 64px 24 74px;
-}
+    }
     .faq__title{
         font-size: 20px;
-}
+    }
     .faq__accordions{
         row-gap: 12px;
         margin-top: 28px;

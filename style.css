@@ -5,9 +5,9 @@
 *{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 body{
-    box-sizing: border-box;
     font-family: "YekanBakh";
     color: var(--text-color);
 }
@@ -15,8 +15,8 @@ body{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-top: 134px;
     padding: 134px 110px 154px;
+    width: 100%;
 }
 .landing__title{
     font-weight: bold;
@@ -26,8 +26,7 @@ body{
 .landing__description{
     font-weight: 400;
     font-size: 28px;
-     margin-top: 19px;
-    margin-right: 9px;
+    margin: 19px 9px 0 0;
 }
 .landing__button{
     background-color: var(--primary-color);
@@ -45,7 +44,8 @@ body{
 }
 .landing__image img{
     width: 477px;
-    height: 477px;
+    height: auto;
+    max-width: 100%;
 }
 .benefits{
     display: flex;
@@ -180,6 +180,92 @@ body{
     font-size: 13px;
     font-weight: 400;
     text-align: justify;
+}
+.roadmap{
+    margin: 107px 83px;
+    box-shadow: 0px 0px 10px 0px #00000014;
+    width: 60%;
+    height: 443px;
+    padding: 30px 28px;
+    border-radius: 20px;
+}
+.roadmap__title{
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+}
+.roadmap__title span{
+    color: var(--primary-color);
+}
+.roadmap__list{
+    display: flex;
+    background-image: url("./icons/line.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.roadmap__item{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+.roadmap__item:nth-child(odd){
+    margin-top: 140px;
+}
+.roadmap__icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+.roadmap__content{
+    margin-top: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.roadmap__content h3{
+    font-size: 16px;
+    font-weight: 600;
+}
+.roadmap__content p{
+    font-size: 12px;
+    font-weight: 300;
+    text-align: center;
+}
+#roadmap__item--html .roadmap__icon{
+    background: linear-gradient(335.58deg, #DC6110 11.4%, #FF802C 96.83%);
+}
+#roadmap__item--js .roadmap__icon{
+    background: linear-gradient(335.58deg, #DAAD0C 11.4%, #FFED00 96.83%);
+}
+#roadmap__item--git .roadmap__icon{
+    background: #E23C16;
+}
+#roadmap__item--react .roadmap__icon{
+    background: linear-gradient(335.58deg, #1376C6 17.63%, #2196F3 94.6%);
+}
+#roadmap__item--next .roadmap__icon{
+   background: linear-gradient(335.58deg, #1B1F23 17.63%, #363C42 94.6%);
+}
+#roadmap__item--html h3{
+    color: #E26715;;
+}
+#roadmap__item--js h3{
+   color: #E7C407;
+}
+#roadmap__item--git h3{
+   color: #E23C16;
+}
+#roadmap__item--react h3{
+   color: #167CCE;
+}
+#roadmap__item--next h3{
+   color: #282828;
 }
 .syllabus{
     background-color: var(--primary-color);
@@ -390,17 +476,24 @@ body{
     bottom: -46px;
     left: 6px;
 }
-
+@media (max-width:991px) {
+    .landing{
+        padding: 40px;
+    }
+    .landing__title{
+        font-size: 36px;
+    }
+    .landing__description{
+        font-size: 22px;
+    }
+}
 
 @media (max-width:767px) {
-    body{
-           padding: 0 29px;
-    }
     .landing{
         flex-direction: column;
         justify-content: space-between;
         align-items: center;
-        padding: 126px 37px 0 37px;
+        padding: 126px 20px 0 20px;
     }
     .landing__details{
         display: contents;
@@ -427,7 +520,6 @@ body{
         height: 42px;
         width: 204px;
         padding:8.5px 35px;
-        text-align: center;
         order: 4;
     }
     .benefits__list a{
@@ -451,6 +543,56 @@ body{
         font-size: 10px;
 
     }
+    .roadmap{
+        margin: 107px 83px;
+        width: 100%;
+        border-radius: 20px;
+}
+    .roadmap__title{
+        font-size: 20px;
+
+    }
+.roadmap__list{
+    display: flex;
+    flex-direction: column;
+    background-image: url("./icons/line.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.roadmap__item{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+.roadmap__item:nth-child(odd){
+    margin-top: 140px;
+}
+.roadmap__icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+.roadmap__content{
+    margin-top: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.roadmap__content h3{
+    font-size: 16px;
+    font-weight: 600;
+}
+.roadmap__content p{
+    font-size: 12px;
+    font-weight: 300;
+    text-align: center;
+}
     .syllabus{
         padding: 20px 21px;
     }

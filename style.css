@@ -300,6 +300,38 @@ body{
     font-weight: 300;
     margin-bottom: 30px;
 }
+.mentors{
+     margin: 83px 107px;
+    width: 60%;
+}
+.mentors__details{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.mentor{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.mentors h2{
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 53px;
+}
+.mentor__name{
+    font-size: 16px;
+    font-weight: 600;
+    margin: 4px auto 3px auto;
+}
+.mentor__career{
+    font-size: 14px;
+    font-weight: 400;
+}
+.pagination{
+    display: none;
+}
 .faq{
     margin: 96px auto 74px;
     position: relative;
@@ -358,6 +390,8 @@ body{
     bottom: -46px;
     left: 6px;
 }
+
+
 @media (max-width:767px) {
     body{
            padding: 0 29px;
@@ -449,6 +483,40 @@ body{
     .arrow-up, .arrow-down{
         width: 16px;
         height: 16px;
+    }
+    .mentors{
+        margin: 0;
+        width: 100%;
+        overflow-x: hidden;
+    }
+    .mentors h2{
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+    .mentor__name{
+        font-size: 20px;
+        margin: 4px auto 3px auto;
+    }
+    .mentor__career{
+        font-size: 16px;
+    }
+    .pagination{
+        display: flex;
+        column-gap: 5px;
+        justify-content: center;
+        margin-top: 8px;
+    }
+    .circle{
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background-color: #D9D9D9;
+    }
+    .rectangle{
+        width: 19px;
+        height: 10px;
+        background-color: var(--primary-color);
+        border-radius: 37px;
     }
     .faq{
         margin: 64px 24 74px;

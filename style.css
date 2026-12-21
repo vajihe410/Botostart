@@ -122,17 +122,17 @@ aside{
     font-weight: 400;
     font-size: 18px;
 }
-.signin-card__realcost p:last-child{
+.signin-card__realcost span{
     text-decoration: line-through;
 }
-.signin-card__cost{
+.signin-card__offercost{
     display: flex;
     justify-content: space-between;
     font-weight: 600;
     font-size: 18px;
      margin: 27px 0;
 }
-.signin-card__cost p:last-child{
+.signin-card__offercost span{
     color: var(--primary-color);
 }
 .signin-card__button{
@@ -388,8 +388,8 @@ aside{
 }
 .mentors__details{
     display: flex;
-    justify-content: space-around;
     align-items: center;
+    column-gap: 8px;
 }
 .mentor{
     display: flex;
@@ -489,7 +489,7 @@ aside{
         flex-direction: column;
         justify-content: space-between;
         align-items: center;
-        padding: 126px 20px 0 20px;
+        padding: 126px 30px 0 30px;
     }
     .landing__details{
         display: contents;
@@ -520,15 +520,22 @@ aside{
     }
     .bootcamp{
         flex-direction: column-reverse;
+        padding: 0;
     }
     .bootcamp-content{
         width: 100%;
+}
+.benefits{
+         padding-inline:30px ;
 }
     .benefits__list a{
         font-size: 16px; 
     }
     .benefits__description{
         font-size: 15px;
+    }
+    .feature{
+          padding-inline:30px ;
     }
     .feature__title{
         margin: 68px auto 24px auto;
@@ -546,27 +553,29 @@ aside{
 
     }
     .roadmap{
-        margin: 107px 83px;
         width: 100%;
         height: auto;
         border-radius: 20px;
-}
+         padding-inline:30px ;
+    }
     .roadmap__title{
         font-size: 20px;
 
     }
-.roadmap__list{
-    display: flex;
-    flex-direction: column;
-    background-image: url("./icons/line-mobile.svg");
-}
-.roadmap__item{
-    flex-direction: row-reverse;
-    margin-top: 30px;
-}
-.roadmap__item:nth-child(odd){
-    margin-top: 140px;
-}
+    .roadmap__list{
+        flex-direction: column;
+        background-image: url("./icons/line-mobile.svg");
+    }
+    .roadmap__item{
+        flex-direction: row-reverse;
+        justify-content:center ;
+        align-items: center;
+        column-gap: 40px;
+        margin-top: 30px;
+    }
+    .roadmap__item:nth-child(odd){
+        margin-top: 140px;
+    }
 .roadmap__icon{
     display: flex;
     align-items: center;
@@ -581,6 +590,7 @@ aside{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    width: 189px;
 }
 .roadmap__content h3{
     font-size: 16px;
@@ -591,17 +601,15 @@ aside{
     font-weight: 300;
     text-align: center;
 }
-    .syllabus{
-        padding: 20px 21px;
-    }
-
+.syllabus{
+     padding-inline:30px ;
+}
     .syllabus__title h2{
         font-size: 24px;
         color: #fff;
         margin-right: 6px;
     }
     .accordions{
-        display: flex;
         flex-direction: column;
         gap: 16px;
         margin-top: 21px;
@@ -626,6 +634,7 @@ aside{
     }
 .teacher{
     margin-top: 63px;
+     padding-inline:30px ;
 }
 .teacher h2{
     margin-bottom: 24px;
@@ -633,13 +642,14 @@ aside{
 }
 .teacher__info{
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
     row-gap: 32px;
 }
 
 .teacher__image{
     width: 228px;
     height: 309px;
-
 }
 
 .teacher__name{
@@ -658,6 +668,10 @@ aside{
         margin: 64px;
         width: 100%;
         overflow-x: hidden;
+        
+    }
+    .mentors__details{
+        column-gap: 10px;
     }
     .mentors h2{
         font-size: 20px;
@@ -669,6 +683,9 @@ aside{
     }
     .mentor__career{
         font-size: 16px;
+    }
+    .mentor__image{
+        transform: scale(0.4);
     }
     .pagination{
         display: flex;
@@ -688,8 +705,27 @@ aside{
         background-color: var(--primary-color);
         border-radius: 37px;
     }
+    aside{
+        width: 100%;
+        margin-top: 20px;
+    }
+    .signin-card__title{
+        display: none;
+    }
+    .signin-card{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .signin-card p, .signin-card span{
+        font-size: 16px;
+    }
+    .signin-card__button{
+        max-width: 41%;
+      padding: 8px 35px;
+    }
     .faq{
-        margin: 64px 24 74px;
+        padding-inline:30px ;
     }
     .faq__title{
         font-size: 20px;
